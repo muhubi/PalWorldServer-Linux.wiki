@@ -29,4 +29,4 @@ _For this Wiki, we will be referencing specifically the PalServer, but this tran
 8. Type `exit` to end your current session and then log back in using your user credentials
 
 9. Verify that your DIRECTORY has been added to $PATH `echo $PATH`
-![image](https://github.com/muhubi/PalWorldServer-Linux/assets/80275086/ae827c74-98d9-4e5a-8699-8f9840406993)
+![image](https://github.com/muhubi/PalWorldServer-Linux/assets/80275086/df0e58d7-57d8-41b4-bfad-e4a4e92ffd48)
