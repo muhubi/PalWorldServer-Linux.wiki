@@ -25,3 +25,8 @@ _For this Wiki, we will be referencing specifically the PalServer, but this tran
 
 7. Press [enter] to write the changes to .bashrc file, this will then exit the .bashrc file and close the nano text editor
 ![image](https://github.com/muhubi/PalWorldServer-Linux/assets/80275086/4c5c325f-a0f7-4ef1-b559-d48362a53589)
+
+8. Type `exit` to end your current session and then log back in using your user credentials
+
+9. Verify that your DIRECTORY has been added to $PATH `echo $PATH`
+![image](https://github.com/muhubi/PalWorldServer-Linux/assets/80275086/ae827c74-98d9-4e5a-8699-8f9840406993)
