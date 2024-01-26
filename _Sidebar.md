@@ -1,1 +1,1 @@
-[GitHub](https://github.com/muhubi) |  [Twitter](https://twitter.com/muhubi)
+[Muhubi GitHub](https://github.com/muhubi) |  [Muhubi Twitter](https://twitter.com/muhubi)
