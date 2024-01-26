@@ -1,0 +1,1 @@
+[How to Geek Reference](https://www.howtogeek.com/658904/how-to-add-a-directory-to-your-path-in-linux/)
