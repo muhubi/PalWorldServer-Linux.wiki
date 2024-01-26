@@ -13,3 +13,5 @@ _This process is actually pretty easy, if all this server is doing is being a de
 
 4. To run test if the install succeeded, enter into your shell `steamcmd` and you should enter the Steam application
 ![image](https://github.com/muhubi/PalWorldServer-Linux/assets/80275086/c7515e77-59c8-4519-b518-fce632cde8ef)
+
+**_After Installing SteamCMD, follow this guide to [install PalServer](https://github.com/muhubi/PalWorldServer-Linux/wiki/Installing-PalServer-using-SteamCMD)_**
