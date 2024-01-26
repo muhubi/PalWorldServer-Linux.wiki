@@ -12,3 +12,5 @@ Command Breakdown for your reference:
 * `2394010` this is the [SteamID](https://steamdb.info/app/2394010/info/) for the PalServer application
 * `validate` forces the SteamCMD to verify the file integrity for the PalServer application
 * `+quit` exits the SteamCMD application
+
+To run the PalServer cd into the installed directory `cd ~/Steam/steamapps/common/PalServer` and run the shell file: `./PalServer.sh`
