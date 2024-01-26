@@ -14,3 +14,14 @@ Command Breakdown for your reference:
 * `+quit` exits the SteamCMD application
 
 To run the PalServer cd into the installed directory `cd ~/Steam/steamapps/common/PalServer` and run the shell file: `./PalServer.sh`
+
+## Common Issue: .steam/sdk64/steamclient.so: cannot open shared object file
+_If the following error message appears, it can be fixed by making the directory and installing the sdk64 application using SteamCMD._ 
+
+_**CAUTION: Only perform this command if the server does not start and you receive the error message `.steam/sdk64/steamclient.so: cannot open shared object file: no such file or directory`. Doing so will force character re-creation and wipe all prior server progress.**_
+
+To resolve, please run the following commands: `mkdir -p ~/.steam/sdk64` 
+
+`steamcmd +login anonymous +app_update 1007 +quit` 
+
+`cp ~/Steam/steamapps/common/Steamworks\ SDK\ Redist/linux64/steamclient.so ~/.steam/sdk64/`
