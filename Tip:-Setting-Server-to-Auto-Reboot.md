@@ -11,9 +11,9 @@ _**Due to the memory leak issues in PalServer, the best way to help mitigate the
 6. Press [ctrl+x] to exit, then press [Y] to confirm the changes to the crontab file, then press [Enter] to save the file.
 
 ## Running the `PalServer_update_run.sh` script after reboot to start PalServer-Linux
-_This section refers to the [PalServer_update_run.sh](https://github.com/muhubi/PalWorldServer-Linux/blob/76e87e5829ba1beb1a40b6f2746decd3fa99f059/Shell%20Scripts/PalServer_update_run.sh) script in this repo_
+_This section refers to the [PalServer_update_run.sh](https://github.com/muhubi/PalWorldServer-Linux/blob/main/Shell%20Scripts/PalServer_update_run.sh) script in this repo_
 
-1. Download the [PalServer_update_run.sh](https://github.com/muhubi/PalWorldServer-Linux/blob/76e87e5829ba1beb1a40b6f2746decd3fa99f059/Shell%20Scripts/PalServer_update_run.sh) script and place in the desires directory of the server.
+1. Download the [PalServer_update_run.sh](https://github.com/muhubi/PalWorldServer-Linux/blob/main/Shell%20Scripts/PalServer_update_run.sh) script and place in the desires directory of the server.
 2. Using the terminal enter the following command `sudo nano/etc/crontab` and press enter. Since this command requires root/sudo privileges please enter your root password and then press enter.
 3. The following window will open in your terminal, using your text editor of choice, if you did not select one it will prompt you to select one (this guide will use nano)
 <img width="831" alt="image" src="https://github.com/muhubi/PalWorldServer-Linux/assets/80275086/e62d21c4-95ae-4f25-be57-6cd3d8ab2324">
