@@ -14,7 +14,7 @@ _**Due to the memory leak issues in PalServer, the best way to help mitigate the
 _This section refers to the [PalServer_update_run.sh](https://github.com/muhubi/PalWorldServer-Linux/blob/main/Shell%20Scripts/PalServer_update_run.sh) script in this repo_
 
 1. Download the [PalServer_update_run.sh](https://github.com/muhubi/PalWorldServer-Linux/blob/main/Shell%20Scripts/PalServer_update_run.sh) script and place in the desires directory of the server.
-2. Using the terminal enter the following command `sudo nano/etc/crontab` and press enter. Since this command requires root/sudo privileges please enter your root password and then press enter.
+2. Using the terminal enter the following command `sudo nano /etc/crontab` and press enter. Since this command requires root/sudo privileges please enter your root password and then press enter.
 3. The following window will open in your terminal, using your text editor of choice, if you did not select one it will prompt you to select one (this guide will use nano)
 <img width="831" alt="image" src="https://github.com/muhubi/PalWorldServer-Linux/assets/80275086/e62d21c4-95ae-4f25-be57-6cd3d8ab2324">
 
