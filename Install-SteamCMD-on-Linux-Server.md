@@ -7,7 +7,7 @@ _This process is actually pretty easy, if all this server is doing is being a de
 `sudo apt update && sudo apt upgrade -y`
 
 2. Add the Multiverse Repository and x86 packages to your server by using the following commands back to back
-`sudo add apt-repository multiverse` `sudo dpkg --add-architecture i386` `sudo apt update && sudo apt upgrade -y`
+`sudo add-apt-repository multiverse` `sudo dpkg --add-architecture i386` `sudo apt update && sudo apt upgrade -y`
 
 3. Install SteamCMD using the following command `sudo apt install steamcmd`
 
